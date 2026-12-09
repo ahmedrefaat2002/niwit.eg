@@ -1,0 +1,583 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171513">
+    <meta name="color-scheme" content="light dark">
+
+    <meta name="description" content="NIWT.EG - Discover places, services and experiences across Egypt.">
+
+    <title>NIWT.EG | Your Way Through Egypt</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            NIWT<span>.EG</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" data-i18n="navHome">Home</a>
+            <a href="#categories" data-i18n="navExplore">Explore</a>
+            <a href="#destinations" data-i18n="navDestinations">Destinations</a>
+            <a href="#banha">Banha</a>
+            <a href="#exchange-rates">Rates</a>
+            <a href="#about" data-i18n="navAbout">About</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <select id="languageSelect" aria-label="Select language">
+                <option value="en">🇬🇧 EN</option>
+                <option value="es">🇪🇸 ES</option>
+                <option value="ru">🇷🇺 RU</option>
+                <option value="zh">🇨🇳 中文</option>
+                <option value="fr">🇫🇷 FR</option>
+                <option value="de">🇩🇪 DE</option>
+            </select>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <span class="theme-toggle-icon" id="themeToggleIcon" aria-hidden="true">☾</span>
+                <span id="themeToggleLabel">Dark mode</span>
+            </button>
+
+            <a href="#categories" class="nav-button" data-i18n="getStarted">
+                Get Started
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main id="mainContent">
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-label" data-i18n="heroLabel">
+                    YOUR WAY THROUGH EGYPT
+                </span>
+
+                <h1 data-i18n="heroTitle">
+                    Discover Egypt.<br>
+                    <span>Your way.</span>
+                </h1>
+
+                <p data-i18n="heroDescription">
+                    Everything you need to explore, live and experience Egypt.
+                    Find places, services and hidden gems wherever you go.
+                </p>
+
+                <div class="search-box">
+
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="What are you looking for?"
+                        data-i18n-placeholder="searchPlaceholder"
+                    >
+
+                    <button id="searchButton" data-i18n="searchButton">
+                        Search
+                    </button>
+
+                </div>
+
+                <div class="popular-searches">
+                    <span data-i18n="popular">Popular:</span>
+                    <button data-search="Restaurants">Restaurants</button>
+                    <button data-search="Pharmacies">Pharmacies</button>
+                    <button data-search="Banks">Banks</button>
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>EGYPT · 27 GOVERNORATES</span>
+                <span>DISCOVER SOMETHING NEW</span>
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section class="section categories-section" id="categories">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow" data-i18n="categoryEyebrow">
+                        EXPLORE EGYPT
+                    </span>
+
+                    <h2 data-i18n="categoryTitle">
+                        Everything you need.
+                    </h2>
+
+                    <p data-i18n="categoryDescription">
+                        Find essential places and services wherever you are.
+                    </p>
+                </div>
+
+                <span class="section-number">01 / 04</span>
+
+            </div>
+
+            <div class="category-grid" id="categoryGrid">
+
+                <div class="category-filters" role="group" aria-label="Filter categories">
+                    <button type="button" class="category-filter active" data-filter="all">All</button>
+                    <button type="button" class="category-filter" data-filter="food">Food</button>
+                    <button type="button" class="category-filter" data-filter="shopping">Shopping</button>
+                    <button type="button" class="category-filter" data-filter="lifestyle">Lifestyle</button>
+                    <button type="button" class="category-filter" data-filter="entertainment">Entertainment</button>
+                    <button type="button" class="category-filter" data-filter="religious">Religious</button>
+                    <button type="button" class="category-filter" data-filter="travel">Travel</button>
+                </div>
+
+                <button class="category-card" data-category="restaurants" data-group="food">
+                    <span class="category-icon">🍽️</span>
+                    <h3 data-i18n="restaurants">Restaurants</h3>
+                    <p data-i18n="foodDesc">Food, cafes and dining</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="Egyptian restaurants" data-group="food">
+                    <span class="category-icon">🍲</span>
+                    <h3>Egyptian restaurants</h3>
+                    <p>Traditional Egyptian dining</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="international halal vegetarian vegan fast food cafes bakeries" data-group="food">
+                    <span class="category-icon">🥗</span>
+                    <h3>International & special dining</h3>
+                    <p>Halal, vegan, fast food and cafes</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="pharmacies" data-group="lifestyle">
+                    <span class="category-icon">💊</span>
+                    <h3 data-i18n="pharmacies">Pharmacies</h3>
+                    <p data-i18n="pharmacyDesc">Medical essentials</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="banks" data-group="lifestyle">
+                    <span class="category-icon">🏦</span>
+                    <h3 data-i18n="banks">Banks & ATMs</h3>
+                    <p data-i18n="bankDesc">Money and banking</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="exchange" data-group="lifestyle">
+                    <span class="category-icon">💱</span>
+                    <h3 data-i18n="exchange">Currency Exchange</h3>
+                    <p data-i18n="exchangeDesc">Exchange your money</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="shopping malls clothing stores shoe stores" data-group="shopping">
+                    <span class="category-icon">🛍️</span>
+                    <h3 data-i18n="shopping">Shopping</h3>
+                    <p data-i18n="shoppingDesc">Malls, clothing and shoes</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="electronics souvenir perfume stores bookshops" data-group="shopping">
+                    <span class="category-icon">🎁</span>
+                    <h3>Specialty stores</h3>
+                    <p>Electronics, perfumes, books and souvenirs</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="markets bazaars" data-group="shopping">
+                    <span class="category-icon">🧺</span>
+                    <h3>Markets & bazaars</h3>
+                    <p>Local products and traditional shopping</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="mosques churches monasteries synagogues worship places" data-group="religious">
+                    <span class="category-icon">🕌</span>
+                    <h3 data-i18n="religion">Religious Places</h3>
+                    <p data-i18n="religionDesc">Mosques, churches and worship places</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="gyms" data-group="lifestyle">
+                    <span class="category-icon">🏋️</span>
+                    <h3 data-i18n="gyms">Gyms & Fitness</h3>
+                    <p data-i18n="gymDesc">Fitness and sports</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="tourism" data-group="travel">
+                    <span class="category-icon">🏛️</span>
+                    <h3 data-i18n="tourism">Tourism</h3>
+                    <p data-i18n="tourismDesc">History and culture</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="cinemas entertainment centers" data-group="entertainment">
+                    <span class="category-icon">🎬</span>
+                    <h3>Cinemas & entertainment</h3>
+                    <p>Movies and family entertainment</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="supermarkets" data-group="lifestyle">
+                    <span class="category-icon">🛒</span>
+                    <h3 data-i18n="supermarkets">Supermarkets</h3>
+                    <p data-i18n="marketDesc">Everyday shopping</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="hospitals" data-group="lifestyle">
+                    <span class="category-icon">🏥</span>
+                    <h3 data-i18n="hospitals">Hospitals</h3>
+                    <p data-i18n="hospitalDesc">Healthcare services</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="transport" data-group="travel">
+                    <span class="category-icon">🚕</span>
+                    <h3 data-i18n="transport">Transportation</h3>
+                    <p data-i18n="transportDesc">Move around Egypt</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+                <button class="category-card" data-category="hotels" data-group="travel">
+                    <span class="category-icon">🏨</span>
+                    <h3 data-i18n="hotels">Hotels & Stays</h3>
+                    <p data-i18n="hotelDesc">Places to stay</p>
+                    <span class="card-arrow">↗</span>
+                </button>
+
+            </div>
+
+            <p id="noResults" class="no-results" hidden>
+                No matching categories found. Try another search.
+            </p>
+
+            <button id="clearSearch" class="clear-search" hidden>
+                Clear search
+            </button>
+
+        </section>
+
+        <!-- EXCHANGE RATES -->
+        <section class="section exchange-section" id="exchange-rates">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EGYPT CURRENCY</span>
+                    <h2>Exchange rates to EGP.</h2>
+                    <p>Latest available reference rates. Rates are checked hourly and may differ from cash exchange prices.</p>
+                </div>
+                <span class="section-number">LIVE RATES</span>
+            </div>
+
+            <div class="rate-grid" aria-label="Currency exchange rates">
+                <article class="rate-card">
+                    <h3>US Dollar <span>USD</span></h3>
+                    <p>1 USD = <strong id="rate-USD">—</strong> EGP</p>
+                </article>
+                <article class="rate-card">
+                    <h3>Euro <span>EUR</span></h3>
+                    <p>1 EUR = <strong id="rate-EUR">—</strong> EGP</p>
+                </article>
+                <article class="rate-card">
+                    <h3>British Pound <span>GBP</span></h3>
+                    <p>1 GBP = <strong id="rate-GBP">—</strong> EGP</p>
+                </article>
+                <article class="rate-card">
+                    <h3>Saudi Riyal <span>SAR</span></h3>
+                    <p>1 SAR = <strong id="rate-SAR">—</strong> EGP</p>
+                </article>
+                <article class="rate-card">
+                    <h3>UAE Dirham <span>AED</span></h3>
+                    <p>1 AED = <strong id="rate-AED">—</strong> EGP</p>
+                </article>
+            </div>
+            <p class="rate-status" id="rateStatus" role="status" aria-live="polite">Loading the latest rates…</p>
+        </section>
+
+
+        <!-- DESTINATIONS -->
+        <section class="section destinations-section" id="destinations">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow" data-i18n="destinationEyebrow">
+                        DISCOVER THE COUNTRY
+                    </span>
+
+                    <h2 data-i18n="destinationTitle">
+                        Explore Egypt.
+                    </h2>
+
+                    <p data-i18n="destinationDescription">
+                        From ancient civilizations to beautiful coastlines.
+                    </p>
+                </div>
+
+                <span class="section-number">02 / 04</span>
+
+            </div>
+
+            <div class="destination-grid">
+
+                <article class="destination-card" data-city="Cairo" role="button" tabindex="0">
+                    <div class="destination-image cairo">
+                        <span>01</span>
+                    </div>
+                    <div class="destination-info">
+                        <span>LOWER EGYPT</span>
+                        <h3>Cairo</h3>
+                        <p>History, culture and city life.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-city="Luxor" role="button" tabindex="0">
+                    <div class="destination-image luxor">
+                        <span>02</span>
+                    </div>
+                    <div class="destination-info">
+                        <span>UPPER EGYPT</span>
+                        <h3>Luxor</h3>
+                        <p>Discover ancient civilization.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-city="Alexandria" role="button" tabindex="0">
+                    <div class="destination-image alexandria">
+                        <span>03</span>
+                    </div>
+                    <div class="destination-info">
+                        <span>MEDITERRANEAN</span>
+                        <h3>Alexandria</h3>
+                        <p>Coastal beauty and history.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-city="Aswan" role="button" tabindex="0">
+                    <div class="destination-image aswan">
+                        <span>04</span>
+                    </div>
+                    <div class="destination-info">
+                        <span>NUBIA</span>
+                        <h3>Aswan</h3>
+                        <p>The beauty of the Nile.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-city="Hurghada" role="button" tabindex="0">
+                    <div class="destination-image hurghada">
+                        <span>05</span>
+                    </div>
+                    <div class="destination-info">
+                        <span>RED SEA</span>
+                        <h3>Hurghada</h3>
+                        <p>Beaches and sea adventures.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-city="Sharm El Sheikh" role="button" tabindex="0">
+                    <div class="destination-image sharm">
+                        <span>06</span>
+                    </div>
+                    <div class="destination-info">
+                        <span>SINAI</span>
+                        <h3>Sharm El Sheikh</h3>
+                        <p>Resorts and underwater beauty.</p>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-city="Banha" role="button" tabindex="0">
+                    <div class="destination-image banha">
+                        <span>07</span>
+                    </div>
+                    <div class="destination-info">
+                        <span>NILE DELTA</span>
+                        <h3>Banha (بنها)</h3>
+                        <p>A local guide to services and places around the sports club.</p>
+                    </div>
+                </article>
+
+            </div>
+            <p class="photo-attribution">
+                Alexandria photo: <a href="https://commons.wikimedia.org/wiki/File:Stanley_Bridge,_Alexandria,_Jan._2019-1.jpg" target="_blank" rel="noopener noreferrer">Shukhrat Saadiyev / Wikimedia Commons</a>,
+                licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+            </p>
+            <p class="photo-attribution">
+                Banha photo: image selected from the Bing image link provided by the site owner.
+            </p>
+
+        </section>
+
+        <!-- CITY LOCAL GUIDES -->
+        <section class="section city-guide-section" id="city-guides">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">LOCAL GUIDES</span>
+                    <h2 id="cityGuideTitle">Explore Cairo.</h2>
+                    <p id="cityGuideDescription">Find restaurants, shopping, services and attractions with live Google Maps listings.</p>
+                </div>
+                <span class="section-number">UPDATED LISTINGS</span>
+            </div>
+
+            <div class="city-tabs" id="cityTabs" role="tablist" aria-label="Choose a city"></div>
+            <div class="city-guide-grid" id="cityGuideGrid"></div>
+            <p class="listing-note">Addresses, prices, opening hours, ratings, menus and contact details are provided by each live listing and should be confirmed directly with the business.</p>
+        </section>
+
+        <!-- BANHA LOCAL PLACES -->
+        <section class="section local-guide-section" id="banha">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">LOCAL GUIDE · QALYUBIA</span>
+                    <h2>Find places in Banha.</h2>
+                    <p>Browse current listings and addresses near Benha Sports Club. Open a search to see businesses, directions and updated map details.</p>
+                </div>
+                <a class="club-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">Benha Sports Club ↗</a>
+            </div>
+
+            <div class="place-grid">
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=men%27s+barbershops+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">💈</span>
+                    <span><strong>Men's barbershops</strong><small>Barbers and haircuts nearby</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=women%27s+beauty+centers+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">💇‍♀️</span>
+                    <span><strong>Women's beauty centers</strong><small>Salons and beauty services nearby</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=restaurants+and+cafes+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">🍽️</span>
+                    <span><strong>Restaurants &amp; cafes</strong><small>Food and coffee nearby</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=pharmacies+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">💊</span>
+                    <span><strong>Pharmacies</strong><small>Nearby pharmacy addresses</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=banks+and+ATMs+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">🏦</span>
+                    <span><strong>Banks &amp; ATMs</strong><small>Bank branches and cash machines</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=supermarkets+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">🛒</span>
+                    <span><strong>Supermarkets</strong><small>Groceries and daily essentials</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=hospitals+and+clinics+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">🏥</span>
+                    <span><strong>Hospitals &amp; clinics</strong><small>Healthcare nearby</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="place-card" href="https://www.google.com/maps/search/?api=1&amp;query=currency+exchange+near+Benha+Sports+Club%2C+Banha%2C+Egypt" target="_blank" rel="noopener noreferrer">
+                    <span class="place-icon" aria-hidden="true">💱</span>
+                    <span><strong>Currency exchange</strong><small>Exchange offices and addresses</small></span>
+                    <span class="place-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+
+                <span class="eyebrow">MORE THAN A TRAVEL GUIDE</span>
+
+                <h2>Egypt feels closer when you know your way.</h2>
+
+                <p>
+                    Whether you're visiting Egypt or making it your home,
+                    NIWT.EG helps you find the places and services you need
+                    in a language you understand.
+                </p>
+
+                <a href="#categories" class="about-button">
+                    Start exploring ↗
+                </a>
+
+            </div>
+
+            <div class="about-decoration">
+                <span>𓂀</span>
+                <p>THE SPIRIT OF EGYPT</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    NIWT<span>.EG</span>
+                </a>
+
+                <p>Your way through Egypt.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Explore</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#banha">Banha</a>
+                <a href="#exchange-rates">Rates</a>
+                <a href="#about">About</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 NIWT.EG. All rights reserved.</p>
+            <p>Made with love for Egypt 🇪🇬</p>
+            <p>developed by Ahmed refaat</p>
+        </div>
+
+    </footer>
+    
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+</body>
+</html>
